@@ -1,0 +1,11 @@
+# Run! texture atlas - named regions inside graphics/texture.png
+# Each line:  name  left  top  width  height    (# starts a comment)
+# Change the art layout here without touching a line of C++.
+
+player_run    0    0    480  96
+player_jump   536  0    69   100
+platform      607  0    10   10
+fireball      870  0    96   32
+rain          0    100  100  100
+menu_pause    770  0    100  100
+menu_over     770  100  100  100
